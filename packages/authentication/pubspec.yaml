@@ -1,0 +1,31 @@
+name: authentication
+description: "Authentication package for CRM application."
+version: 0.0.1
+publish_to: 'none'
+homepage:
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.6
+  core:
+    path: ../core
+  ui_kit:
+    path: ../ui_kit
+  json_annotation: ^4.9.0
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  json_serializable: ^6.9.0
+  bloc_test: ^9.1.5
+  mocktail: ^1.0.1
+
+flutter:
